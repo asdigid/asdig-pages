@@ -3,6 +3,8 @@
 namespace Tests\Feature;
 
 use App\Models\User;
+use App\Support\XkarEditorialActivity;
+use App\Support\XkarLayoutDraft;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
 use Tests\TestCase;
@@ -47,7 +49,7 @@ final class XkarWorkflowTest extends TestCase
     public function test_queue_schedules_and_publishes_only_once(): void
     {
         $id = $this->entry(['review_state' => 'in_review']);
-        $this->get('/admin/dashboard')->assertOk()->assertSee('In review or ready (1)');
+        $this->get('/admin/dashboard')->assertOk()->assertSee('Awaiting review (1)');
         $this->get('/admin/publishing/queue')->assertOk()->assertSee('First Story');
         $at = now()->addMinutes(2);
         $this->post("/admin/publishing/stories/$id/schedule", ['scheduled_at' => $at->format('Y-m-d\TH:i')])
@@ -117,7 +119,7 @@ final class XkarWorkflowTest extends TestCase
         $asset = DB::table('xkar_cms_media')->insertGetId(['path' => $path, 'name' => 'Featured asset', 'alt' => '']);
         $id = $this->entry(['story_images' => json_encode([['path' => $path]], JSON_THROW_ON_ERROR)]);
         $this->get('/admin/publishing/media?filter=missing-alt')->assertOk()
-            ->assertSee('Featured asset')->assertSee('Used by 1')->assertSee('First Story');
+            ->assertSee('Featured asset')->assertSee('Where used (1)')->assertSee('First Story');
         $this->post("/admin/publishing/media/$asset/archive")->assertSessionHasErrors('media');
         DB::table('xkar_cms_entries')->where('id', $id)->update(['story_images' => null]);
         $this->post("/admin/publishing/media/$asset/archive")->assertSessionHas('saved');
@@ -175,7 +177,7 @@ final class XkarWorkflowTest extends TestCase
     public function test_stale_edits_are_rejected_and_rich_recovery_is_sanitized(): void
     {
         $id = $this->entry();
-        $version = \App\Support\XkarEditorialActivity::version(DB::table('xkar_cms_entries')->find($id));
+        $version = XkarEditorialActivity::version(DB::table('xkar_cms_entries')->find($id));
         $endpoint = "/admin/stories/$id";
         $this->get($endpoint)->assertOk()->assertSee($version)->assertSee('Restore local edits');
         $this->post($endpoint, $this->storyForm('second', false) + ['editor_version' => $version])
@@ -285,8 +287,8 @@ final class XkarWorkflowTest extends TestCase
             'items' => ['portfolio' => ['label' => 'Draft portfolio link', 'position' => 0, 'enabled' => 1]],
         ])->assertSessionHas('saved', 'Navigation draft saved.');
 
-        $state = \App\Support\XkarLayoutDraft::saved();
-        $version = \App\Support\XkarLayoutDraft::version($state);
+        $state = XkarLayoutDraft::saved();
+        $version = XkarLayoutDraft::version($state);
         $this->get('/')->assertOk()->assertDontSee('Draft headline')->assertSee('id="about"', false);
         $this->get('/admin/publishing/layout?device=mobile')->assertOk()->assertSee('width:390px', false);
         $frame = '/admin/publishing/layout/frame?version='.$version;
@@ -300,7 +302,7 @@ final class XkarWorkflowTest extends TestCase
         $this->post('/admin/publishing/layout', ['action' => 'restore', 'version' => $version])
             ->assertSessionHasErrors('layout');
         $this->post('/admin/publishing/layout', [
-            'action' => 'restore', 'version' => \App\Support\XkarLayoutDraft::version(\App\Support\XkarLayoutDraft::saved()),
+            'action' => 'restore', 'version' => XkarLayoutDraft::version(XkarLayoutDraft::saved()),
         ])->assertSessionHas('saved', 'Previous website layout restored.');
         $this->get('/')->assertOk()->assertDontSee('Draft headline')->assertSee('id="about"', false);
     }
