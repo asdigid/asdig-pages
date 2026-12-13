@@ -9,7 +9,8 @@ return new class extends Migration {
     public function up(): void
     {
         $owner = DB::table('xkar_cms_settings')->where('key', 'admin_user_id')->value('value');
-        if (!$owner || !DB::table('users')->where('id', $owner)->exists()) {
+        if (($owner !== null && !DB::table('users')->where('id', $owner)->exists())
+            || ($owner === null && DB::table('users')->exists())) {
             throw new RuntimeException('The first CMS administrator must exist before adding editorial roles.');
         }
 
@@ -18,7 +19,7 @@ return new class extends Migration {
                 $table->foreignId('user_id')->primary()->constrained('users')->restrictOnDelete();
             });
         }
-        if (!DB::table('xkar_cms_owner_guard')->exists()) {
+        if ($owner !== null && !DB::table('xkar_cms_owner_guard')->exists()) {
             DB::table('xkar_cms_owner_guard')->insertOrIgnore(['user_id' => $owner]);
         }
 
