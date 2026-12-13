@@ -1,0 +1,28 @@
+#xkar-admin-sidebar .xkar-rail-added-icon {
+    margin-inline-end: 8px;
+    vertical-align: -3px;
+}
+@media (min-width: 681px) {
+    .workspace.xkar-icon-rail { grid-template-columns: 66px minmax(0, 1fr); }
+    .workspace.xkar-icon-rail > .panel { margin-inline-start: 0; }
+    .workspace.xkar-icon-rail > aside { padding: 12px 8px; }
+    .xkar-icon-rail > aside .brand {
+        display: grid;
+        place-items: center;
+        width: 38px;
+        height: 38px;
+        margin: 0 auto 12px;
+        background: url('/xkar-admin-rail-mark.svg') center / 32px no-repeat;
+    }
+    .xkar-icon-rail > aside .brand img { visibility: hidden; }
+    .xkar-icon-rail > aside nav a {
+        display: grid;
+        place-items: center;
+        height: 36px;
+        margin-inline: 0;
+        padding: 0;
+    }
+    .xkar-icon-rail > aside nav a > span,
+    .xkar-icon-rail > aside nav .xkar-nav-child::before { display: none; }
+    .xkar-icon-rail > aside nav a > svg { display: block; margin: 0 !important; }
+}

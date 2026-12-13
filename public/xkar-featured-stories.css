@@ -1,0 +1,48 @@
+.xkar-stories-grid > .xkar-story-featured {
+    grid-column: 1 / -1;
+    min-block-size: clamp(15rem, 23vw, 20rem);
+    padding: clamp(1.25rem, 3vw, 2.25rem);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    border-color: var(--theme-border, var(--border));
+}
+.xkar-stories-grid > .xkar-story-featured h2 {
+    font-size: clamp(1.5rem, 4vw, 2.25rem);
+    margin-block: .4rem 0;
+}
+.xkar-story-featured .xkar-featured-label {
+    color: var(--theme-link, var(--indigo));
+    font-size: .875rem;
+    font-weight: 700;
+}
+
+.xkar-stories-grid > article {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    min-block-size: clamp(12rem, 20vw, 15rem);
+}
+.xkar-stories-grid > .xkar-story-featured {
+    min-block-size: clamp(20rem, 37vw, 26rem);
+}
+.xkar-story-read-more {
+    position: static;
+    margin-block-start: auto;
+    align-self: flex-end;
+    padding-block-start: 1rem;
+    font-weight: 700;
+}
+.xkar-story-read-more::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+}
+.xkar-stories-grid > article:focus-within {
+    outline: 2px solid var(--theme-link, var(--indigo));
+    outline-offset: 2px;
+}

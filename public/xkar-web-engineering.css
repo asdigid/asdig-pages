@@ -1,0 +1,88 @@
+body[data-xkar-website-design="web-engineering"] {
+    --indigo: #1d4ed8;
+    --navy: #0f172a;
+    --lavender: #eef3fc;
+    --white: #fff;
+    --border: #dce6fa;
+    --muted: #334155;
+    --theme-accent: var(--indigo);
+    --theme-bg: #fbf8f3;
+    --theme-card: #fff;
+    --xkar-display-font: "Plus Jakarta Sans", Inter, system-ui, sans-serif;
+    --xkar-card-shadow: 0 1px 3px #0f172a0a, 0 8px 24px -4px #0f172a0a;
+    color: var(--navy);
+    background: var(--theme-bg);
+    font-family: Inter, system-ui, sans-serif;
+}
+
+[data-xkar-website-design="web-engineering"] :is(h1, h2, h3) {
+    font-family: var(--xkar-display-font);
+    color: var(--navy);
+}
+
+[data-xkar-website-design="web-engineering"] > header {
+    background: rgb(255 255 255 / 88%);
+    border-color: var(--border);
+    backdrop-filter: blur(12px);
+}
+
+[data-xkar-website-design="web-engineering"] > main .wrap {
+    max-inline-size: 72rem;
+}
+
+[data-xkar-website-design="web-engineering"] #home.hero:not([style*="--xkar-section-color"]):not(.xkar-hero-has-image) {
+    background:
+        linear-gradient(#0f172a08 1px, transparent 1px) 0 0 / 36px 36px,
+        linear-gradient(90deg, #0f172a08 1px, transparent 1px) 0 0 / 36px 36px,
+        radial-gradient(ellipse at 12% 18%, #dbeafe 0%, transparent 64%),
+        linear-gradient(135deg, #eef3fc 0%, #f7f8fc 48%, #fbf8f3 100%);
+}
+
+[data-xkar-website-design="web-engineering"] #home.hero .xkar-child-layout--slider > .xkar-child-track > .xkar-child-item {
+    text-align: center;
+    justify-items: center;
+    align-content: center;
+}
+
+[data-xkar-website-design="web-engineering"] #home.hero .xkar-child-layout--slider .xkar-child-item :is(h1, p) {
+    margin-inline: auto;
+}
+
+[data-xkar-website-design="web-engineering"] #home.hero .xkar-child-layout--slider .xkar-child-item h1 {
+    max-inline-size: 25ch;
+    font-size: clamp(2rem, 5vw, 3.375rem);
+    font-weight: 800;
+    line-height: 1.12;
+}
+
+[data-xkar-website-design="web-engineering"] #home.hero .xkar-child-layout--slider .xkar-child-item p {
+    max-inline-size: 58ch;
+}
+
+[data-xkar-website-design="web-engineering"] #home.hero .xkar-child-layout--slider .xkar-child-item .text-link {
+    display: inline-block;
+    padding: .65rem 1rem;
+    background: var(--indigo);
+    color: white;
+    border-radius: .65rem;
+    text-decoration: none;
+}
+
+[data-xkar-website-design="web-engineering"] main :is(.grid > article, form.contact-form) {
+    border-radius: 1rem;
+    box-shadow: var(--xkar-card-shadow);
+}
+
+[data-xkar-website-design="web-engineering"] main .tint {
+    background-color: var(--lavender);
+}
+
+[data-xkar-website-design="web-engineering"] > footer {
+    background: var(--navy);
+    color: #fff;
+}
+
+[data-xkar-website-design="web-engineering"] :is(a, button):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}

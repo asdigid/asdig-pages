@@ -1,0 +1,21 @@
+:root[data-xkar-theme="dark"] { color-scheme: dark; color: #eeeef4; background: #14141b; }
+:root[data-xkar-theme="dark"] :is(.panel, .account > div, input, textarea, select, button) { color: #eeeef4; background: #20202a; border-color: #40404d; }
+:root[data-xkar-theme="dark"] :is(header, .card) { border-color: #40404d; }
+:root[data-xkar-theme="dark"] :is(p, .card span) { color: #c4c4d2; }
+:root[data-xkar-theme="dark"] a { color: #b9b5ff; }
+:root[data-xkar-theme="dark"] :is(nav a:hover, nav a[aria-current]) { background: #303044; }
+:root[data-xkar-theme="dark"] .brand img { background: #fff; border-radius: 4px; }
+
+:root[data-xkar-admin-choice="teal-light"] {
+    --admin-blue: #0f766e;
+    --admin-blue-hover: #115e59;
+    --admin-tint: #edf8f6;
+    --admin-active: #d5f1eb;
+}
+:root[data-xkar-admin-choice="teal-dark"] {
+    --admin-blue: #78ded0;
+    --admin-blue-hover: #a4eee4;
+    --admin-tint: #203334;
+    --admin-active: #254747;
+}
+:root[data-xkar-admin-choice="teal-dark"] .workspace a { color: var(--admin-blue); }

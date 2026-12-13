@@ -1,0 +1,13 @@
+.xkar-story-modal {
+    width: min(640px, calc(100% - 24px));
+    max-height: calc(100dvh - 24px);
+    border: 1px solid var(--admin-border, #d8e1ed);
+    border-radius: 10px;
+    padding: clamp(14px, 3vw, 22px);
+    color: var(--admin-ink, #19283d);
+    background: var(--admin-surface, #fff);
+}
+.xkar-story-modal::backdrop { background: #101d35a6; }
+.xkar-story-modal-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.xkar-story-modal-header h2 { margin: 0; }
+.xkar-story-modal textarea { width: 100%; resize: vertical; }

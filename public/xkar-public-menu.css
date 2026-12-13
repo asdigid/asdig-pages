@@ -1,0 +1,18 @@
+.xkar-public-menu-toggle[hidden] { display: none; }
+.xkar-public-menu-toggle {
+    color: var(--navy, #172554);
+    background: #fff;
+    border: 1px solid var(--border, #d8e1ed);
+    border-radius: .5rem;
+    padding: .5rem .75rem;
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+}
+@media (max-width: 760px) {
+    header .bar { justify-content: space-between; }
+    #xkar-public-menu { flex: 1 0 100%; flex-direction: column; gap: .15rem; padding-block: .35rem; }
+    #xkar-public-menu[hidden] { display: none; }
+    #xkar-public-menu a { display: block; padding: .55rem .65rem; border-radius: .4rem; }
+    #xkar-public-menu a[aria-current] { background: var(--lavender, #eef2ff); }
+}

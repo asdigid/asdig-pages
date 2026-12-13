@@ -1,0 +1,9 @@
+@media (max-width: 1280px) {
+    .workspace[data-xkar-admin-workspace] > .panel > main {
+        padding-inline: 16px;
+    }
+
+    .workspace[data-xkar-admin-workspace] .xkar-dashboard-widgets {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

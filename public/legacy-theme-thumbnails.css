@@ -1,0 +1,16 @@
+.xkar-legacy-theme-thumbnail {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+}
+button.xkar-legacy-theme-thumbnail { cursor: pointer; }
+.xkar-legacy-theme-thumbnail img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 7 / 5;
+    object-fit: cover;
+}
+.xkar-legacy-theme-thumbnail:focus-visible { outline: 2px solid currentColor; outline-offset: -3px; }

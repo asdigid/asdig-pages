@@ -1,0 +1,62 @@
+.xkar-editor-layout > fieldset[hidden] { display: none; }
+.xkar-editor-layout .xkar-editor-fields > [data-story-images-editor] {
+    border-top: 1px solid var(--admin-border, #d8e1ed);
+    padding-top: .75rem;
+}
+.xkar-editor-layout .xkar-editor-fields > [data-story-images-editor] > legend {
+    position: static;
+    clip-path: none;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    font-weight: 650;
+    padding-inline-end: .5rem;
+}
+[data-story-images-editor] p { margin: 0 0 .75rem; }
+[data-story-image-list] { display: grid; gap: .65rem; }
+.xkar-story-image-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: .6rem;
+    border: 1px solid var(--admin-border, #d8e1ed);
+    border-radius: .45rem;
+    padding: .65rem;
+}
+.xkar-story-image-row label {
+    min-width: 0;
+    display: grid;
+    gap: .3rem;
+}
+.xkar-story-image-row :is(input, select) { width: 100%; min-width: 0; box-sizing: border-box; }
+.xkar-story-image-buttons { grid-column: 1 / -1; }
+.xkar-story-image-buttons, .xkar-story-gallery-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+:is(.xkar-story-image-buttons, .xkar-story-gallery-controls)[hidden] { display: none; }
+[data-story-image-add] { margin-top: .65rem; }
+
+.xkar-story-gallery, .xkar-story-figure { margin: 1.25rem 0; }
+.xkar-story-gallery-track {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 100%;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scroll-snap-type: x mandatory;
+    align-items: start;
+}
+.xkar-story-gallery-track .xkar-story-figure { scroll-snap-align: start; margin: 0; }
+.xkar-story-figure img {
+    display: block;
+    width: 100%;
+    max-height: min(65vh, 36rem);
+    object-fit: contain;
+    border-radius: .5rem;
+}
+.xkar-story-figure figcaption { margin-top: .4rem; text-align: center; overflow-wrap: anywhere; }
+.xkar-story-gallery-controls { justify-content: center; margin-top: .65rem; }
+.xkar-story-gallery-controls button { min-width: 44px; min-height: 44px; cursor: pointer; }
+.xkar-story-gallery-controls button[aria-disabled="true"] { opacity: .5; cursor: default; }

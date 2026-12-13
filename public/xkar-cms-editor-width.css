@@ -1,0 +1,19 @@
+.cms-editor > .contact-form {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+}
+
+.cms-editor > .contact-form :is(input:not([type="hidden"]), select, textarea) {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+}
+
+.cms-editor > .contact-form textarea {
+    resize: vertical;
+}
+
+.cms-editor > .contact-form button {
+    justify-self: start;
+}

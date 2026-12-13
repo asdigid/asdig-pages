@@ -1,0 +1,29 @@
+[data-xkar-nav-overflow] {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: none;
+}
+
+[data-xkar-nav-overflow] > * {
+    box-sizing: border-box;
+    flex: 0 0 max(64px, 19%);
+    min-width: 0;
+}
+
+[data-xkar-nav-overflow] > [data-xkar-nav-home] {
+    position: sticky;
+    order: -1;
+    left: 0;
+    z-index: 1;
+    background-color: var(--xkar-nav-home-background);
+}
+
+[data-xkar-nav-overflow] > [data-xkar-nav-account] {
+    position: sticky;
+    right: 0;
+    z-index: 1;
+    background-color: var(--xkar-nav-dock-background, Canvas);
+}

@@ -1,0 +1,27 @@
+.cms-editor {
+    container-type: inline-size;
+}
+
+@container (min-width: 34rem) {
+    .workspace .cms-editor > .contact-form {
+        display: grid;
+        grid-template-columns: minmax(8rem, 10rem) minmax(0, 1fr);
+        column-gap: 1rem;
+        row-gap: .65rem;
+        align-items: start;
+    }
+
+    .cms-editor > .contact-form > label {
+        grid-column: 1;
+        padding-top: .45rem;
+        font-weight: 600;
+    }
+
+    .cms-editor > .contact-form > :is(input:not([type="hidden"]), select, textarea, p, button) {
+        grid-column: 2;
+    }
+
+    .cms-editor > .contact-form > p {
+        margin: 0;
+    }
+}

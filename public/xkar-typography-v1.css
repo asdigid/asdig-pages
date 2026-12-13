@@ -1,0 +1,27 @@
+:root {
+    --xkar-body-font: Inter, system-ui, sans-serif;
+    --xkar-heading-font: Manrope, Inter, system-ui, sans-serif;
+}
+
+body {
+    font-family: var(--xkar-body-font);
+}
+button, input, select, textarea {
+    font-family: inherit;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--xkar-heading-font);
+    font-weight: 700;
+}
+h1 {
+    font-weight: 800;
+    letter-spacing: -.045em;
+}
+nav a {
+    font-weight: 600;
+}
+header .logo img {
+    display: block;
+    width: 132px;
+    height: auto;
+}

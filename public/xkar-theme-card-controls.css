@@ -1,0 +1,30 @@
+.xkar-theme-card-action { display: none !important; }
+.xkar-theme-thumbnail-anchor,
+.xkar-theme-card-with-badge { position: relative; }
+
+button.xkar-theme-preview-hit {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+}
+button.xkar-theme-preview-hit:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: -3px;
+}
+.xkar-theme-active-badge {
+    position: absolute;
+    inset-block-start: .55rem;
+    inset-inline-end: .55rem;
+    padding: .2rem .55rem;
+    border-radius: 999px;
+    background: #065f46;
+    color: #fff;
+    font-size: .75rem;
+    font-weight: 700;
+    line-height: 1.4;
+    pointer-events: none;
+}

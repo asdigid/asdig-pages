@@ -1,0 +1,5 @@
+@media (max-width: 760px) {
+    #home.hero {
+        padding-block-start: clamp(2.25rem, 4.8vw, 4.2rem);
+    }
+}

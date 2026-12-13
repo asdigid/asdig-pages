@@ -1,0 +1,5 @@
+@media (max-width: 760px) {
+    section:is(#home, #about, #services, #portfolio, #news, #contact) {
+        padding-block-start: 30px;
+    }
+}

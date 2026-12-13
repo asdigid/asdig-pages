@@ -1,0 +1,5 @@
+@media (max-width: 760px) {
+    #home.hero {
+        padding-block-start: 30px;
+    }
+}

@@ -1,0 +1,52 @@
+.xkar-navigation-table { min-inline-size: 52rem; }
+.xkar-navigation-table tr[data-menu-row] > td:first-child {
+    padding-inline-start: calc(.65rem + var(--xkar-menu-depth, 0) * 1.2rem);
+    width: 59%;
+}
+.xkar-menu-destination {
+    display: flex;
+    align-items: center;
+    gap: .45rem;
+    min-width: 0;
+}
+.xkar-menu-destination > select { flex: 1; min-width: 8rem; }
+.xkar-navigation-table .xkar-menu-destination > input[aria-label="Manual URL"] {
+    display: none;
+    margin: 0;
+    min-width: 8rem;
+    width: 42%;
+}
+.xkar-navigation-table .xkar-menu-destination:has(select option[value="manual"]:checked) > input[aria-label="Manual URL"] {
+    display: block;
+}
+.xkar-menu-depth-guide {
+    display: none;
+    color: var(--admin-link, #255ea7);
+    opacity: .65;
+    flex: none;
+}
+[data-xkar-menu-nested] .xkar-menu-depth-guide { display: inline; }
+.xkar-menu-destination button[data-xkar-menu-grip] {
+    flex: none;
+    display: inline-grid;
+    place-items: center;
+    margin: 0;
+}
+[data-xkar-menu-grip] svg { display: block; pointer-events: none; }
+.xkar-menu-drag-preview {
+    position: fixed;
+    inset: 0 auto auto 0;
+    z-index: 120;
+    pointer-events: none;
+    max-inline-size: min(22rem, calc(100vw - 2rem));
+    padding: .45rem .75rem;
+    border: 1px solid #2563eb;
+    border-radius: .5rem;
+    background: var(--admin-surface, Canvas);
+    color: var(--admin-ink, CanvasText);
+    box-shadow: 0 .35rem 1rem #0f172a26;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+[data-xkar-menu-drop="child"] { box-shadow: inset .25rem 0 #2563eb, inset 0 -2px #2563eb; }

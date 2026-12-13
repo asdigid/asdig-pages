@@ -1,0 +1,19 @@
+.xkar-login-confirmation {
+    width: min(26rem, calc(100% - 2rem));
+    box-sizing: border-box;
+    padding: 1.5rem;
+    border: 1px solid var(--admin-border, #d8e1ed);
+    border-radius: .75rem;
+    color: var(--admin-ink, #19283d);
+    background: var(--admin-surface, #fff);
+}
+.xkar-login-confirmation::backdrop { background: #111827b3; }
+.xkar-login-confirmation h2 { margin-top: 0; }
+.xkar-login-confirmation button {
+    padding: .6rem .9rem;
+    border: 1px solid var(--admin-blue, #245ca6);
+    border-radius: .45rem;
+    color: var(--admin-surface, #fff);
+    background: var(--admin-blue, #245ca6);
+    cursor: pointer;
+}

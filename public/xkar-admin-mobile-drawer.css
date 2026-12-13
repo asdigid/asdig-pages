@@ -1,0 +1,45 @@
+#xkar-admin-sidebar .brand img {
+    content: url('/xkar-admin-logo-primary.svg');
+    background: transparent;
+    border-radius: 0;
+    height: auto;
+    object-fit: contain;
+}
+html[data-xkar-theme="dark"] #xkar-admin-sidebar .brand img {
+    content: url('/xkar-admin-logo-dark.svg');
+    background: transparent;
+}
+.xkar-admin-drawer-scrim { display: none; }
+
+@media (max-width: 680px) {
+    .workspace > #xkar-admin-sidebar[hidden] { display: none !important; }
+    .workspace > #xkar-admin-sidebar:not([hidden]) {
+        display: block;
+        position: fixed;
+        inset: 0 auto 0 0;
+        z-index: 102;
+        width: min(17rem, calc(100vw - 3rem));
+        box-sizing: border-box;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        padding: max(1rem, env(safe-area-inset-top)) .75rem max(1rem, env(safe-area-inset-bottom));
+        background: var(--admin-surface, #fff);
+        color: var(--admin-ink, #172554);
+        box-shadow: .25rem 0 1.5rem #11182740;
+    }
+    #xkar-admin-sidebar nav {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: .25rem;
+    }
+    #xkar-admin-sidebar nav a { display: block; }
+    #xkar-admin-sidebar nav .xkar-nav-child { display: flex; margin-inline-start: 1rem; }
+    .xkar-admin-drawer-scrim:not([hidden]) {
+        display: block;
+        position: fixed;
+        inset: 0;
+        z-index: 101;
+        background: #11182780;
+    }
+}

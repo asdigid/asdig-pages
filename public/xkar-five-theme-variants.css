@@ -1,0 +1,245 @@
+[data-xkar-variant="emerald"] {
+    --th-primary: #10B981;
+    --th-primary-hover: #059669;
+    --th-accent: #F59E0B;
+    --th-primary-soft: rgba(16, 185, 129, 0.12);
+    --th-primary-border: rgba(16, 185, 129, 0.28);
+    --th-dark-bg: #061E19;
+    --th-dark-surface: #0A2E26;
+    --th-dark-deep: #041310;
+    --th-sec-a: #F2F8F6;
+    --th-sec-b: #E4F1EC;
+    --th-card: #FFFFFF;
+    --th-card-border: #CBE4DA;
+    --th-text-main: #061E19;
+    --th-text-muted: #3A544C;
+    --th-text-subtle: #5C7870;
+    --th-input-bg: #F6FBF9;
+    --th-glow-primary: rgba(16, 185, 129, 0.42);
+    --th-glow-accent: rgba(245, 158, 11, 0.34);
+    --th-grid-dark: rgba(167, 243, 208, 0.07);
+    --th-grid-light: rgba(16, 185, 129, 0.055);
+    --th-hero-grad: radial-gradient(circle at 18% 20%, rgba(16, 185, 129, 0.36) 0%, rgba(10, 46, 38, 0.25) 45%, transparent 72%),
+        radial-gradient(circle at 84% 24%, rgba(245, 158, 11, 0.18) 0%, rgba(16, 185, 129, 0.1) 45%, transparent 75%),
+        linear-gradient(160deg, #041310 0%, #061E19 48%, #0A2E26 100%);
+    --th-contact-grad: radial-gradient(circle at 15% 15%, rgba(16, 185, 129, 0.28) 0%, transparent 55%),
+        radial-gradient(circle at 88% 82%, rgba(245, 158, 11, 0.16) 0%, transparent 58%),
+        linear-gradient(165deg, #061E19 0%, #0A2E26 52%, #061E19 100%);
+    --xkar-variant-button: #047857;
+}
+[data-xkar-variant="violet"] {
+    --th-primary: #7C3AED;
+    --th-primary-hover: #6D28D9;
+    --th-accent: #A78BFA;
+    --th-primary-soft: rgba(124, 58, 237, 0.18);
+    --th-primary-border: rgba(167, 139, 250, 0.32);
+    --th-dark-bg: #09090F;
+    --th-dark-surface: #12121C;
+    --th-dark-deep: #050508;
+    --th-sec-a: #0C0C14;
+    --th-sec-b: #10101B;
+    --th-card: #151524;
+    --th-card-border: #282842;
+    --th-text-main: #F8FAFC;
+    --th-text-muted: #A1A1AA;
+    --th-text-subtle: #71717A;
+    --th-input-bg: #0D0D17;
+    --th-glow-primary: rgba(124, 58, 237, 0.48);
+    --th-glow-accent: rgba(167, 139, 250, 0.38);
+    --th-grid-dark: rgba(167, 139, 250, 0.08);
+    --th-grid-light: rgba(124, 58, 237, 0.08);
+    --th-hero-grad: radial-gradient(circle at 20% 22%, rgba(124, 58, 237, 0.42) 0%, rgba(18, 18, 28, 0.25) 45%, transparent 72%),
+        radial-gradient(circle at 82% 24%, rgba(167, 139, 250, 0.22) 0%, transparent 70%),
+        linear-gradient(160deg, #050508 0%, #09090F 48%, #12121C 100%);
+    --th-contact-grad: radial-gradient(circle at 18% 18%, rgba(124, 58, 237, 0.34) 0%, transparent 55%),
+        radial-gradient(circle at 85% 80%, rgba(167, 139, 250, 0.2) 0%, transparent 58%),
+        linear-gradient(165deg, #09090F 0%, #12121C 52%, #09090F 100%);
+    --xkar-variant-button: #7c3aed;
+}
+[data-xkar-variant="terracotta"] {
+    --th-primary: #C2410C;
+    --th-primary-hover: #9A3412;
+    --th-accent: #F59E0B;
+    --th-primary-soft: rgba(194, 65, 12, 0.11);
+    --th-primary-border: rgba(194, 65, 12, 0.26);
+    --th-dark-bg: #1C1917;
+    --th-dark-surface: #292524;
+    --th-dark-deep: #12100E;
+    --th-sec-a: #FAF7F2;
+    --th-sec-b: #F2ECE1;
+    --th-card: #FFFFFF;
+    --th-card-border: #E5DCCB;
+    --th-text-main: #1C1917;
+    --th-text-muted: #57534E;
+    --th-text-subtle: #78716C;
+    --th-input-bg: #FAF7F2;
+    --th-glow-primary: rgba(194, 65, 12, 0.36);
+    --th-glow-accent: rgba(245, 158, 11, 0.32);
+    --th-grid-dark: rgba(251, 191, 36, 0.06);
+    --th-grid-light: rgba(194, 65, 12, 0.045);
+    --th-hero-grad: radial-gradient(circle at 20% 22%, rgba(194, 65, 12, 0.38) 0%, rgba(41, 37, 36, 0.25) 46%, transparent 72%),
+        radial-gradient(circle at 82% 24%, rgba(245, 158, 11, 0.2) 0%, transparent 72%),
+        linear-gradient(160deg, #12100E 0%, #1C1917 48%, #292524 100%);
+    --th-contact-grad: radial-gradient(circle at 18% 18%, rgba(194, 65, 12, 0.3) 0%, transparent 55%),
+        radial-gradient(circle at 85% 80%, rgba(245, 158, 11, 0.18) 0%, transparent 58%),
+        linear-gradient(165deg, #1C1917 0%, #292524 52%, #1C1917 100%);
+    --xkar-variant-button: #c2410c;
+}
+[data-xkar-variant="nordic"] {
+    --th-primary: #0D9488;
+    --th-primary-hover: #0F766E;
+    --th-accent: #38BDF8;
+    --th-primary-soft: rgba(13, 148, 136, 0.11);
+    --th-primary-border: rgba(13, 148, 136, 0.26);
+    --th-dark-bg: #0F2933;
+    --th-dark-surface: #163A47;
+    --th-dark-deep: #091B22;
+    --th-sec-a: #FFFFFF;
+    --th-sec-b: #F0F7F9;
+    --th-card: #FFFFFF;
+    --th-card-border: #D4E6EC;
+    --th-text-main: #0F2933;
+    --th-text-muted: #475569;
+    --th-text-subtle: #64748B;
+    --th-input-bg: #F4FAFC;
+    --th-glow-primary: rgba(13, 148, 136, 0.38);
+    --th-glow-accent: rgba(56, 189, 248, 0.34);
+    --th-grid-dark: rgba(186, 230, 253, 0.07);
+    --th-grid-light: rgba(13, 148, 136, 0.045);
+    --th-hero-grad: radial-gradient(circle at 20% 22%, rgba(13, 148, 136, 0.38) 0%, rgba(22, 58, 71, 0.25) 46%, transparent 72%),
+        radial-gradient(circle at 82% 24%, rgba(56, 189, 248, 0.22) 0%, transparent 72%),
+        linear-gradient(160deg, #091B22 0%, #0F2933 48%, #163A47 100%);
+    --th-contact-grad: radial-gradient(circle at 18% 18%, rgba(13, 148, 136, 0.3) 0%, transparent 55%),
+        radial-gradient(circle at 85% 80%, rgba(56, 189, 248, 0.18) 0%, transparent 58%),
+        linear-gradient(165deg, #0F2933 0%, #163A47 52%, #0F2933 100%);
+    --xkar-variant-button: #0f766e;
+}
+[data-xkar-variant="crimson"] {
+    --th-primary: #E11D48;
+    --th-primary-hover: #BE123C;
+    --th-accent: #FB7185;
+    --th-primary-soft: rgba(225, 29, 72, 0.11);
+    --th-primary-border: rgba(225, 29, 72, 0.26);
+    --th-dark-bg: #111318;
+    --th-dark-surface: #1A1D24;
+    --th-dark-deep: #090A0D;
+    --th-sec-a: #F4F5F7;
+    --th-sec-b: #E8EAEE;
+    --th-card: #FFFFFF;
+    --th-card-border: #D5D9E2;
+    --th-text-main: #111318;
+    --th-text-muted: #3F4451;
+    --th-text-subtle: #646B7A;
+    --th-input-bg: #F6F7F9;
+    --th-glow-primary: rgba(225, 29, 72, 0.4);
+    --th-glow-accent: rgba(251, 113, 133, 0.34);
+    --th-grid-dark: rgba(255, 255, 255, 0.06);
+    --th-grid-light: rgba(17, 19, 24, 0.045);
+    --th-hero-grad: radial-gradient(circle at 20% 22%, rgba(225, 29, 72, 0.36) 0%, rgba(26, 29, 36, 0.25) 46%, transparent 72%),
+        radial-gradient(circle at 82% 24%, rgba(251, 113, 133, 0.18) 0%, transparent 72%),
+        linear-gradient(160deg, #090A0D 0%, #111318 48%, #1A1D24 100%);
+    --th-contact-grad: radial-gradient(circle at 18% 18%, rgba(225, 29, 72, 0.28) 0%, transparent 55%),
+        radial-gradient(circle at 85% 80%, rgba(251, 113, 133, 0.16) 0%, transparent 58%),
+        linear-gradient(165deg, #111318 0%, #1A1D24 52%, #111318 100%);
+    --xkar-variant-button: #be123c;
+}
+
+body[data-xkar-variant] {
+    --indigo: var(--xkar-variant-button);
+    --navy: var(--th-text-main);
+    --lavender: var(--th-sec-b);
+    --white: var(--th-card);
+    --border: var(--th-card-border);
+    --muted: var(--th-text-muted);
+    --theme-bg: var(--th-sec-a);
+    --theme-card: var(--th-card);
+    --theme-accent: var(--th-primary);
+    background: var(--theme-bg);
+    color: var(--navy);
+}
+
+body[data-xkar-variant="violet"] {
+    color-scheme: dark;
+    --indigo: var(--th-accent);
+}
+
+body[data-xkar-variant] > header,
+body[data-xkar-variant] main :is(.grid > article, form.contact-form) {
+    background-color: var(--theme-card);
+    border-color: var(--border);
+}
+
+body[data-xkar-variant] main :is(input, textarea, select) {
+    background-color: var(--th-input-bg);
+    color: var(--navy);
+}
+
+body[data-xkar-variant] > footer {
+    color: #fff;
+    background: var(--th-dark-deep);
+}
+
+body[data-xkar-variant] #home.hero:not(.xkar-hero-has-image, [style*="--xkar-section-color"]) {
+    background: var(--th-hero-grad);
+    color: white;
+}
+
+body[data-xkar-variant] #home.hero:not(.xkar-hero-has-image, [style*="--xkar-section-color"]) :is(h1, h2, h3, p, button) {
+    color: inherit;
+}
+
+body[data-xkar-variant] #home.hero:not(.xkar-hero-has-image, [style*="--xkar-section-color"]) .xkar-child-layout--slider[data-xkar-child-layout] {
+    background: transparent;
+    border-color: transparent;
+}
+
+body[data-xkar-variant] .button:not(.outline),
+body[data-xkar-variant] #home.hero:not(.xkar-hero-has-image, [style*="--xkar-section-color"]) .text-link {
+    color: white;
+    background: var(--xkar-variant-button);
+    border-color: var(--xkar-variant-button);
+}
+
+body[data-xkar-variant] #home.hero:not(.xkar-hero-has-image, [style*="--xkar-section-color"]) .text-link {
+    padding: .65rem 1rem;
+    border-radius: .65rem;
+}
+
+body[data-xkar-variant] #home.hero .xkar-child-layout--slider > .xkar-child-track > .xkar-child-item {
+    text-align: center;
+    justify-items: center;
+    align-content: center;
+}
+
+body[data-xkar-variant] #home.hero .xkar-child-layout--slider .xkar-child-item :is(h1, p) {
+    margin-inline: auto;
+}
+
+.xkar-variant-card .xkar-engineering-thumbnail-header {
+    background: var(--th-sec-a);
+    color: var(--th-text-main);
+    border-color: var(--th-card-border);
+}
+
+.xkar-variant-card .xkar-engineering-thumbnail-hero {
+    background: var(--th-hero-grad);
+    color: white;
+}
+
+.xkar-variant-card .xkar-engineering-thumbnail-hero span {
+    background: var(--xkar-variant-button);
+}
+
+.xkar-variant-thumbnail-button {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    cursor: pointer;
+    font: inherit;
+}
+.xkar-variant-thumbnail-button:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: -3px;
+}

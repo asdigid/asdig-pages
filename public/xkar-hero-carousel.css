@@ -1,0 +1,14 @@
+.xkar-hero-carousel [hidden] { display: none !important; }
+.xkar-hero-slide img { display: block; max-width: 100%; width: 100%; height: auto; border-radius: 1rem; }
+.xkar-hero-controls { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; margin-top: 1.5rem; }
+.xkar-hero-controls button {
+    background: var(--theme-card, var(--white, #fff));
+    color: var(--navy, #172554);
+    border: 1px solid var(--border, #d8e1ed);
+    border-radius: .4rem;
+    min-height: 44px;
+    min-width: 44px;
+    padding: .35rem .65rem;
+    cursor: pointer;
+}
+.xkar-hero-controls button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }

@@ -1,0 +1,88 @@
+.xkar-account-dialog {
+    box-sizing: border-box;
+    width: min(28rem, calc(100% - 2rem));
+    max-height: calc(100dvh - 2rem);
+    overflow: auto;
+    border: 1px solid var(--border, #dce2f4);
+    border-radius: 1rem;
+    padding: clamp(1rem, 4vw, 2rem);
+    color: var(--navy, CanvasText);
+    background: var(--theme-card, Canvas);
+}
+.xkar-account-dialog::backdrop { background: rgb(15 23 42 / 64%); }
+.xkar-account-dialog form { margin-block: 1rem; }
+.xkar-account-dialog label { display: block; margin-block: .7rem .3rem; font-weight: 650; }
+.xkar-account-dialog input:not([type="checkbox"]) {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 44px;
+    padding: .5rem .7rem;
+    background: var(--theme-bg, Canvas);
+    color: inherit;
+    border: 1px solid var(--border, #dce2f4);
+    border-radius: .4rem;
+    font: inherit;
+}
+.xkar-account-dialog a { color: var(--indigo, LinkText); }
+.xkar-account-dialog :focus-visible { outline: 2px solid var(--indigo, LinkText); outline-offset: 2px; }
+.xkar-account-dialog [data-xkar-login-error] { font-weight: 650; }
+
+/* XKAR sign-in success */
+.xkar-account-dialog [hidden] { display: none !important; }
+.xkar-account-dialog h2 {
+    font-size: clamp(1.5rem, 4vw, 2.125rem);
+    line-height: 1.2;
+}
+.xkar-account-dialog .actions { align-items: center; }
+.xkar-account-dialog .actions button {
+    min-height: 44px;
+    border-radius: .5rem;
+    padding: .55rem .85rem;
+    font: inherit;
+    cursor: pointer;
+}
+.xkar-account-dialog .actions button:not(.button) {
+    color: inherit;
+    background: transparent;
+    border: 1px solid var(--border, #dce2f4);
+}
+.xkar-account-dialog a.button { color: white; }
+
+/* XKAR wider account modal */
+.xkar-account-dialog {
+    width: min(39.2rem, calc(100% - 2rem));
+    padding: clamp(1.125rem, 4vw, 2rem);
+}
+.xkar-account-dialog h2 { padding-inline-end: 3rem; }
+.xkar-account-dialog [data-xkar-account-dismiss] {
+    position: absolute;
+    inset-block-start: .65rem;
+    inset-inline-end: .65rem;
+    min-inline-size: 44px;
+    min-block-size: 44px;
+    border: 0;
+    border-radius: .5rem;
+    background: transparent;
+    color: inherit;
+    font: 1.5rem/1 system-ui, sans-serif;
+    cursor: pointer;
+}
+.xkar-account-dialog [data-xkar-account-dismiss]:hover {
+    background: color-mix(in srgb, currentColor 8%, transparent);
+}
+.xkar-account-dialog [data-xkar-account-login] > .actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .85rem;
+}
+.xkar-account-dialog [data-xkar-account-login] button[type="submit"] {
+    width: 100%;
+    min-height: 48px;
+}
+.xkar-account-dialog [data-xkar-account-close] { justify-self: end; }
+
+/* XKAR sign-in continuity */
+.xkar-account-dialog--signed-in {
+    min-height: min(var(--xkar-login-open-height), calc(100dvh - 2rem));
+}
+.xkar-account-dialog--signed-in #xkar-login-success-description { margin-top: .6rem; }

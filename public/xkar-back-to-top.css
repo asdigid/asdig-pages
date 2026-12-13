@@ -1,0 +1,20 @@
+.xkar-back-to-top {
+    position: fixed;
+    right: max(clamp(1rem, 2.5vw, 2rem), calc(env(safe-area-inset-right) + .75rem));
+    bottom: max(clamp(1rem, 2.5vw, 2rem), calc(env(safe-area-inset-bottom) + .75rem));
+    z-index: 20;
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    color: #fff;
+    background: #4338ca;
+    border: 1px solid transparent;
+    border-radius: .75rem;
+    box-shadow: 0 4px 14px #17255438;
+    cursor: pointer;
+}
+.xkar-back-to-top[hidden] { display: none; }
+.xkar-back-to-top:hover { background: #172554; }
+.xkar-back-to-top:focus-visible { outline: 2px solid #4338ca; outline-offset: 3px; }

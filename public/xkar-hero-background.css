@@ -1,0 +1,42 @@
+#home.hero.xkar-hero-backdrop {
+    position: relative;
+    isolation: isolate;
+    background: var(--xkar-section-color, linear-gradient(125deg,
+        var(--lavender, var(--theme-card, #e9eefb)),
+        var(--theme-bg, var(--white, #fff)) 78%));
+}
+
+#home.hero.xkar-hero-backdrop.xkar-hero-contained {
+    inline-size: min(72rem, 100% - 2rem);
+    margin-inline: auto;
+    border-radius: .9rem;
+}
+
+#home.hero.xkar-hero-backdrop > .wrap.xkar-hero-content--fixed {
+    width: min(72rem, 100% - 2rem);
+    margin-inline: auto;
+}
+
+#home.hero.xkar-hero-backdrop > .wrap.xkar-hero-content--fluid {
+    width: calc(100% - 2rem);
+    max-width: none;
+    margin-inline: auto;
+}
+
+#home.hero.xkar-hero-backdrop .xkar-child-layout--slider[data-xkar-child-layout] {
+    background: transparent;
+    border-color: transparent;
+}
+
+#home.hero.xkar-hero-has-image .xkar-child-layout--slider[data-xkar-child-layout] {
+    background: color-mix(in srgb, var(--theme-card, var(--white, #fff)) 92%, transparent);
+}
+
+@media (min-width: 1024px) {
+    #home.hero.xkar-hero-backdrop .xkar-child-layout--slider > .xkar-child-track > .xkar-child-item {
+        padding-inline: clamp(3rem, 5vw, 5rem);
+    }
+
+    #home.hero.xkar-hero-backdrop .xkar-child-item h1 { max-inline-size: 30ch; }
+    #home.hero.xkar-hero-backdrop .xkar-child-item p { max-inline-size: 62ch; }
+}

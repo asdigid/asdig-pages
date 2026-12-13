@@ -1,0 +1,33 @@
+.xkar-navigation-editor fieldset { min-inline-size: 0; }
+.xkar-navigation-editor .cms-table-scroll { overflow-x: auto; margin-block: .75rem; }
+.xkar-navigation-table { width: 100%; }
+.xkar-navigation-table [data-menu-row] > td:first-child {
+    padding-inline-start: calc(.65rem + min(calc(var(--xkar-menu-depth, 0) * 1.125rem), 12vw));
+}
+.xkar-navigation-table input[aria-label="Manual URL"] {
+    display: block;
+    margin-block-start: .4rem;
+    max-inline-size: 100%;
+}
+.xkar-navigation-table :is(input, select) { max-inline-size: 100%; }
+header .xkar-layout-menu--top {
+    border: 0;
+    background: transparent;
+}
+header .xkar-layout-menu--top .xkar-layout-menu-bar { padding: 0; gap: .55rem; }
+header .xkar-layout-menu--top .xkar-layout-menu-group--none { gap: .15rem; }
+header .xkar-layout-menu--top .xkar-layout-menu-bar a {
+    padding: .6rem .7rem;
+    font-size: .95rem;
+    font-weight: 650;
+}
+header .xkar-layout-menu--top .xkar-layout-menu-bar a[aria-current] {
+    text-decoration: underline;
+    text-underline-offset: .25em;
+}
+header .xkar-layout-menu--top .xkar-layout-menu-group--left,
+header .xkar-layout-menu--top .xkar-layout-menu-group--right { max-inline-size: none; }
+@media (max-width: 767px) {
+    header .xkar-layout-menu--top { min-width: 0; }
+    header .xkar-layout-menu--top .xkar-layout-menu-bar { flex-wrap: wrap; }
+}

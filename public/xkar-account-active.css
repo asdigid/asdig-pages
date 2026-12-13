@@ -1,0 +1,8 @@
+@media (max-width: 767px) {
+    a.xkar-account-current {
+        color: var(--indigo, var(--navy, LinkText));
+        background: color-mix(in srgb, currentColor 12%, transparent);
+        border-radius: .5rem;
+        font-weight: 700;
+    }
+}

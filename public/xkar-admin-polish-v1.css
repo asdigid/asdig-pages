@@ -1,0 +1,92 @@
+:root {
+    --admin-bg: #f3f6fa;
+    --admin-surface: #fff;
+    --admin-ink: #19283d;
+    --admin-muted: #506078;
+    --admin-border: #d8e1ed;
+    --admin-tint: #eef4fc;
+    --admin-blue: #245ca6;
+    --admin-blue-hover: #1b4782;
+    --admin-active: #e2edfc;
+    color: var(--admin-ink);
+    background: var(--admin-bg);
+}
+:root[data-xkar-theme="dark"] {
+    --admin-bg: #14141b;
+    --admin-surface: #20202a;
+    --admin-ink: #eeeef4;
+    --admin-muted: #c4c4d2;
+    --admin-border: #40404d;
+    --admin-tint: #282834;
+    --admin-blue: #a9c9ff;
+    --admin-blue-hover: #c9ddff;
+    --admin-active: #303c52;
+}
+.workspace { grid-template-columns: 205px minmax(0, 1fr); }
+.workspace > aside { padding: 19px 12px; }
+.workspace .brand { margin: 0 8px 19px; }
+.workspace > aside nav a { padding: 8px 10px; }
+.workspace > aside nav a[aria-current] { color: var(--admin-blue); background: var(--admin-active); }
+.workspace > aside nav a:hover { background: var(--admin-active); }
+.workspace .panel { border-color: var(--admin-border); }
+.workspace header { min-height: 48px; border-color: var(--admin-border); }
+.workspace header summary { padding: .3rem .65rem; border: 1px solid var(--admin-border); border-radius: .4rem; }
+.workspace main { max-width: none; min-width: 0; padding: clamp(12px, 2vw, 24px); }
+.workspace main h1 { font-size: 20px; }
+.workspace main h2 { font-size: 16px; }
+.workspace main a { color: var(--admin-blue); }
+.workspace main a:hover { color: var(--admin-blue-hover); }
+.workspace a:focus-visible, .workspace button:focus-visible, .workspace input:focus-visible,
+.workspace select:focus-visible, .workspace textarea:focus-visible, .workspace summary:focus-visible {
+    outline: 2px solid var(--admin-blue);
+    outline-offset: 2px;
+}
+.workspace .dashboard-grid { gap: 10px; }
+.workspace .dashboard-grid .card { border-color: var(--admin-border); padding: 13px 14px; }
+.workspace .dashboard-grid .card:hover { border-color: var(--admin-blue); background: var(--admin-tint); }
+.workspace .cms-editor { border-color: var(--admin-border); margin-block: 12px; padding: 12px; }
+.workspace .cms-editor > summary { color: var(--admin-blue); }
+.workspace .cms-editor .contact-form { width: 100%; max-width: none; min-width: 0; }
+.workspace .cms-editor :is(input:not([type="hidden"]), select, textarea) { width: 100%; min-width: 0; }
+.workspace .cms-editor textarea { resize: vertical; }
+.workspace main :is(input,select,textarea,button) { border-color: var(--admin-border); }
+.workspace main .button, .workspace .cms-filters button {
+    justify-self: start;
+    padding: 6px 12px;
+    color: var(--admin-surface);
+    background: var(--admin-blue);
+    border-color: var(--admin-blue);
+    font-weight: 650;
+}
+.workspace main .button:hover, .workspace .cms-filters button:hover { background: var(--admin-blue-hover); }
+.workspace .cms-filters {
+    padding: 10px 12px;
+    border: 1px solid var(--admin-border);
+    border-radius: 7px;
+    background: var(--admin-tint);
+    margin-bottom: 10px;
+}
+.workspace .cms-filters input { max-width: 100%; }
+.workspace .cms-filters [data-cms-reset] { padding: 6px 2px; }
+.workspace [data-cms-status]:empty { display: none; }
+.workspace .cms-table-scroll {
+    border: 1px solid var(--admin-border);
+    border-radius: 7px;
+}
+.workspace .cms-table :is(th,td) { padding: 7px 10px; border-color: var(--admin-border); }
+.workspace .cms-table thead { background: var(--admin-tint); }
+.workspace .cms-table tbody tr:nth-child(even) { background: var(--admin-tint); }
+.workspace .cms-table tbody tr:hover { background: var(--admin-active); }
+.workspace .cms-table tbody tr:last-child td { border-bottom: 0; }
+.workspace .cms-status { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: .86em; font-weight: 650; }
+.workspace .cms-status--published { color: #14533b; background: #d8f3e5; }
+.workspace .cms-status--draft { color: #5b4619; background: #f7edcf; }
+.workspace .cms-table [draggable] { padding: 2px 6px; color: var(--admin-blue); }
+.workspace .cms-table .cms-child { padding-inline-start: 1.65rem; }
+
+@media (max-width: 680px) {
+    .workspace > aside { padding: 10px; }
+    .workspace .brand { margin-bottom: 6px; }
+    .workspace .cms-filters label:first-child { flex: 1 1 100%; }
+    .workspace .cms-filters input { width: 100%; }
+}

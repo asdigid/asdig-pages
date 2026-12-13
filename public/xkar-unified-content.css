@@ -1,0 +1,63 @@
+.xkar-content-list .xkar-content-heading,
+.xkar-content-list-meta,
+.xkar-content-filter-actions {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+}
+.xkar-content-list .xkar-content-heading,
+.xkar-content-list-meta { justify-content: space-between; }
+.xkar-content-list .xkar-content-heading {
+    position: static;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+}
+.xkar-content-list .xkar-content-heading h1 { margin: 0; }
+.xkar-content-filters {
+    display: grid;
+    grid-template-columns: minmax(9rem, 2fr) repeat(3, minmax(7rem, 1fr)) auto;
+    gap: .7rem;
+    align-items: end;
+    margin-block: .8rem;
+}
+.xkar-content-filters label { display: grid; gap: .3rem; }
+.xkar-content-filters input,
+.xkar-content-filters select { width: 100%; min-width: 0; }
+.xkar-content-table-frame { max-height: min(68dvh, 52rem); overflow: auto; padding: 0; }
+.xkar-content-table { width: 100%; text-align: start; }
+.xkar-content-table thead th {
+    position: sticky;
+    z-index: 1;
+    top: 0;
+    background: var(--admin-surface, #fff);
+}
+.xkar-content-table th, .xkar-content-table td {
+    padding: .6rem .75rem;
+    border-bottom: 1px solid var(--admin-border, #dbe3ee);
+    text-align: start;
+}
+.xkar-content-table tbody th { font-weight: 500; overflow-wrap: anywhere; }
+.xkar-content-table tbody tr:hover,
+.xkar-content-table tbody tr:focus-within { background: var(--admin-hover, #edf4ff); }
+.xkar-content-status {
+    display: inline-block;
+    padding: .15rem .5rem;
+    border-radius: .5rem;
+    font-size: .83rem;
+    color: #26354a;
+    background: #eaf0f6;
+}
+.xkar-content-status--published { color: #14543b; background: #d6f3e4; }
+.xkar-content-status--review, .xkar-content-status--scheduled, .xkar-content-status--ready { color: #1f4991; background: #e0ebff; }
+.xkar-content-status--changes { color: #714510; background: #fff0ce; }
+.xkar-content-actions summary { cursor: pointer; }
+.xkar-content-actions div { display: grid; gap: .35rem; padding-block: .35rem; }
+.xkar-content-mobile-meta { display: none; }
+@media (max-width: 850px) {
+    .xkar-content-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .xkar-content-table .xkar-content-secondary { display: none; }
+    .xkar-content-mobile-meta { display: block; margin-top: .25rem; }
+}
+
+.xkar-content-table [data-unified-row] { cursor: pointer; }

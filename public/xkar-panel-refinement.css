@@ -1,0 +1,303 @@
+/* Panel-style publishing workspace */
+:root {
+    --pages-accent: #245ca6;
+    --pages-active: #e7effc;
+    --pages-on-accent: white;
+}
+:root:is([data-xkar-theme*="teal"], [data-xkar-admin-theme*="teal"], [data-xkar-theme-palette="teal"]) {
+    --pages-accent: #0f766e;
+    --pages-active: #dcf3ef;
+}
+:root:is([data-xkar-theme*="dark"], [data-xkar-admin-theme*="dark"]) {
+    --pages-accent: #a9c9ff;
+    --pages-active: #263955;
+    --pages-on-accent: #102139;
+}
+:root:is([data-xkar-theme*="teal"], [data-xkar-admin-theme*="teal"], [data-xkar-theme-palette="teal"]):is([data-xkar-theme*="dark"], [data-xkar-admin-theme*="dark"]) {
+    --pages-accent: #82e4d7;
+    --pages-active: #183d3c;
+    --pages-on-accent: #09332e;
+}
+.workspace > aside, .workspace > .panel > header {
+    background: var(--admin-surface, Canvas);
+    border-color: var(--admin-border, #d8e1ed);
+}
+.workspace > aside nav :is(a, summary):hover,
+.workspace > aside nav a[aria-current] {
+    background: var(--pages-active);
+    color: var(--pages-accent);
+}
+.workspace > .panel > header { min-block-size: 3.5rem; }
+.workspace > .panel > main { padding: clamp(1rem, 2.5vw, 2rem); }
+.workspace main h1 { font-size: clamp(1.35rem, 2vw, 1.75rem); }
+.workspace .cms-filters { border-radius: .55rem; }
+.workspace .cms-table :is(th, td) { padding: .7rem .8rem; }
+.workspace .cms-table tbody tr:hover { background: var(--pages-active); }
+.workspace main .button:is(button, a), .workspace .cms-filters button {
+    background: var(--pages-accent);
+    border-color: var(--pages-accent);
+    color: var(--pages-on-accent);
+}
+.workspace main .button:is(button, a):hover, .workspace .cms-filters button:hover {
+    background: var(--pages-accent);
+    filter: brightness(.92);
+}
+.workspace :is(button, a, input, textarea, select, summary):focus-visible {
+    outline: 2px solid var(--pages-accent);
+    outline-offset: 2px;
+}
+.workspace form[data-publishing-editor].pages-writing-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(14rem, 19rem);
+    align-items: start;
+    gap: 1rem;
+    width: 100%;
+    max-width: none;
+}
+.pages-writing-body, .pages-writing-settings, .pages-writing-actions {
+    background: var(--admin-surface, Canvas);
+    border: 1px solid var(--admin-border, #d8e1ed);
+    border-radius: .65rem;
+    padding: 1rem;
+    min-width: 0;
+}
+.pages-writing-body, .pages-writing-fields { display: grid; gap: .55rem; }
+.pages-writing-body :is(input, textarea), .pages-writing-fields :is(input, textarea, select) {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+}
+.pages-writing-body textarea[name="body"] {
+    min-height: 22rem;
+    padding: .85rem;
+    font: inherit;
+    line-height: 1.65;
+    resize: vertical;
+}
+.pages-writing-settings summary { cursor: pointer; font-weight: 650; }
+.pages-writing-settings[open] summary { margin-bottom: .85rem; }
+.pages-writing-actions {
+    grid-column: 1 / -1;
+    position: sticky;
+    bottom: 0;
+    z-index: 2;
+}
+.pages-writing-body .publishing-format { display: flex; flex-wrap: wrap; gap: .4rem; }
+@media (max-width: 900px) {
+    .workspace form[data-publishing-editor].pages-writing-layout { grid-template-columns: minmax(0, 1fr); }
+    .pages-writing-body textarea[name="body"] { min-height: 15rem; }
+}
+
+/* Full-height navigation and a flat workspace, matching the Panel shell. */
+.workspace[data-xkar-panel-shell] {
+    --pages-sidebar-width: 16rem;
+    --pages-header-height: 4.5rem;
+    min-height: 100dvh;
+    gap: 0;
+    background: var(--admin-bg, #f3f6fa);
+}
+.workspace[data-xkar-panel-shell] > .panel {
+    min-width: 0;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+    background: transparent;
+}
+.workspace[data-xkar-panel-shell] > .panel > header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    box-sizing: border-box;
+    min-height: var(--pages-header-height);
+    padding-inline: clamp(1rem, 3vw, 2.5rem);
+    border-bottom: 1px solid var(--admin-border, #d8e1ed);
+    border-radius: 0;
+}
+.workspace[data-xkar-panel-shell] > .panel > main {
+    box-sizing: border-box;
+    padding: clamp(1rem, 3vw, 2.5rem);
+    padding-block-start: clamp(.5rem, 1.5vw, 1.25rem);
+}
+.workspace[data-xkar-panel-shell] .cms-table-scroll {
+    background: var(--admin-surface, Canvas);
+    border: 1px solid var(--admin-border, #d8e1ed);
+    border-radius: .6rem;
+}
+.workspace[data-xkar-panel-shell] > aside nav a[aria-current] {
+    box-shadow: inset 3px 0 var(--pages-accent);
+}
+.workspace[data-xkar-panel-shell] .xkar-menu-tabs a[aria-current] {
+    border-color: var(--pages-accent);
+    color: var(--pages-accent);
+    background: var(--pages-active);
+}
+@media (min-width: 681px) {
+    .workspace[data-xkar-panel-shell] {
+        grid-template-columns: var(--pages-sidebar-width) minmax(0, 1fr);
+    }
+    .workspace[data-xkar-panel-shell].xkar-sidebar-collapsed {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .workspace[data-xkar-panel-shell].xkar-icon-rail {
+        grid-template-columns: 4.25rem minmax(0, 1fr);
+    }
+    .workspace[data-xkar-panel-shell] > aside {
+        position: sticky;
+        top: 0;
+        align-self: start;
+        box-sizing: border-box;
+        height: 100dvh;
+        padding: 1.25rem .85rem;
+        overflow-y: auto;
+        border-inline-end: 1px solid var(--admin-border, #d8e1ed);
+    }
+    .workspace[data-xkar-panel-shell]:not(.xkar-icon-rail) > aside .brand {
+        margin-block: .25rem 1.5rem;
+    }
+    .workspace[data-xkar-panel-shell]:not(.xkar-icon-rail) > aside nav :is(a, summary) {
+        padding: .65rem .75rem;
+        border-radius: .45rem;
+    }
+}
+@media (max-width: 680px) {
+    .workspace[data-xkar-panel-shell] { --pages-header-height: 3.5rem; }
+}
+
+/* Workspace section tabs */
+.workspace[data-xkar-panel-shell] :is(.xkar-menu-tabs, .xkar-appearance-tabs, [data-workspace-tabs], [role="tablist"]) {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: .5rem;
+    max-inline-size: 100%;
+    min-inline-size: 0;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    padding: .2rem .2rem .8rem;
+    margin-block: 0 1rem;
+    border-block-end: 1px solid var(--admin-border, #d8e1ed);
+}
+.workspace[data-xkar-panel-shell] :is(.xkar-menu-tabs, .xkar-appearance-tabs, [data-workspace-tabs], [role="tablist"])
+    > :is(a, button, [role="tab"]) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    gap: .4rem;
+    box-sizing: border-box;
+    min-block-size: 2.75rem;
+    padding: .45rem .85rem;
+    border: 1px solid var(--admin-border, #d8e1ed);
+    border-radius: .55rem;
+    background: var(--admin-surface, Canvas);
+    color: var(--admin-ink, CanvasText);
+    font-size: .875rem;
+    font-weight: 600;
+    white-space: nowrap;
+    text-decoration: none;
+}
+.workspace[data-xkar-panel-shell] :is(.xkar-menu-tabs, .xkar-appearance-tabs, [data-workspace-tabs], [role="tablist"])
+    > :is(a, button, [role="tab"]):is(:hover, [aria-current]:not([aria-current="false"]), [aria-selected="true"], [aria-pressed="true"]) {
+    color: var(--pages-accent);
+    background: var(--pages-active);
+    border-color: var(--pages-accent);
+}
+
+/* Menu link checkbox accent */
+.workspace .xkar-navigation-editor input[type="checkbox"][name$="[active]"] {
+    accent-color: var(--pages-accent, var(--admin-blue, #245ca6));
+}
+
+/* Admin underline tabs */
+.workspace[data-xkar-panel-shell] :is(.xkar-menu-tabs, .xkar-appearance-tabs, [data-workspace-tabs], [role="tablist"]) {
+    gap: .25rem;
+    padding: 0;
+    border-block-end: 1px solid var(--admin-border, #d8e1ed);
+    overflow-x: auto;
+    flex-wrap: nowrap;
+}
+.workspace[data-xkar-panel-shell] :is(.xkar-menu-tabs, .xkar-appearance-tabs, [data-workspace-tabs], [role="tablist"])
+    > :is(a, button, [role="tab"]) {
+    position: relative;
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: .4rem;
+    min-block-size: 2.75rem;
+    padding: .5rem .75rem;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+    color: var(--admin-muted, #506078);
+    font-weight: 500;
+    white-space: nowrap;
+    text-decoration: none;
+}
+.workspace[data-xkar-panel-shell] :is(.xkar-menu-tabs, .xkar-appearance-tabs, [data-workspace-tabs], [role="tablist"])
+    > :is(a, button, [role="tab"]):hover {
+    background: transparent;
+    color: var(--pages-accent);
+}
+.workspace[data-xkar-panel-shell] :is(.xkar-menu-tabs, .xkar-appearance-tabs, [data-workspace-tabs], [role="tablist"])
+    > :is(a, button, [role="tab"]):is([aria-current]:not([aria-current="false"]), [aria-selected="true"], [aria-pressed="true"]) {
+    background: transparent;
+    color: var(--pages-accent);
+    font-weight: 650;
+}
+.workspace[data-xkar-panel-shell] :is(.xkar-menu-tabs, .xkar-appearance-tabs, [data-workspace-tabs], [role="tablist"])
+    > :is(a, button, [role="tab"]):is([aria-current]:not([aria-current="false"]), [aria-selected="true"], [aria-pressed="true"])::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    block-size: 2px;
+    background: currentColor;
+}
+.workspace[data-xkar-panel-shell] :is(.xkar-menu-tabs, .xkar-appearance-tabs, [data-workspace-tabs], [role="tablist"])
+    > :is(a, button, [role="tab"]):focus-visible {
+    outline-offset: -3px;
+}
+
+/* Icons for admin navigation and tabs */
+.workspace .xkar-admin-nav-icon {
+    inline-size: 1rem;
+    block-size: 1rem;
+    flex: none;
+    vertical-align: -.15em;
+}
+.workspace #xkar-admin-sidebar .xkar-admin-nav-icon { margin-inline-end: .45rem; }
+.workspace.xkar-icon-rail #xkar-admin-sidebar .xkar-admin-nav-icon { margin-inline-end: 0; }
+.workspace .xkar-breadcrumbs [data-pages-admin-label] { opacity: 1; }
+
+/* Active underline at the tab row edge */
+.workspace[data-xkar-panel-shell] :is(.xkar-menu-tabs, .xkar-appearance-tabs, [data-workspace-tabs], [role="tablist"]) {
+    border-block-end: 0;
+    padding-block-end: 0;
+}
+.workspace [data-xkar-menu-toolbar] {
+    border-block-end: 0 !important;
+    padding-block-end: 0 !important;
+}
+.workspace [data-xkar-menu-toolbar] > .xkar-menu-tabs {
+    padding-block-end: 0 !important;
+}
+
+/* Shared baseline behind the active admin tab underline */
+.workspace[data-xkar-panel-shell] :is(.xkar-menu-tabs, .xkar-appearance-tabs, [data-workspace-tabs], [role="tablist"]) {
+    border-block-end: 0;
+    padding-block-end: 0;
+    box-shadow: inset 0 -1px var(--admin-border, #d8e1ed);
+}
+.workspace[data-xkar-panel-shell] [data-xkar-menu-toolbar] {
+    align-items: stretch !important;
+    border-block-end: 0 !important;
+    padding-block-end: 0 !important;
+    box-shadow: inset 0 -1px var(--admin-border, #d8e1ed);
+}
+.workspace[data-xkar-panel-shell] [data-xkar-menu-toolbar] > .xkar-menu-tabs {
+    padding-block-end: 0 !important;
+    box-shadow: none;
+}
+.workspace[data-xkar-panel-shell] [data-xkar-menu-toolbar] > a.button { align-self: center; }

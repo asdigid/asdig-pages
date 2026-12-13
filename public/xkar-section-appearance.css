@@ -1,0 +1,31 @@
+#main .xkar-section-backdrop {
+    position: relative;
+    isolation: isolate;
+    background: var(--xkar-section-color, var(--theme-card, var(--white, #fff)));
+}
+.xkar-section-image {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    overflow: hidden;
+    border-radius: inherit;
+    pointer-events: none;
+}
+.xkar-section-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.xkar-section-image::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--xkar-section-color, var(--theme-bg, var(--white, #fff)));
+    opacity: var(--xkar-section-overlay);
+}
+#main .xkar-section-wide > article { background: transparent; border: 0; }
+#main .xkar-section-fluid { width: auto; margin-inline: clamp(1rem, 3vw, 2.5rem); }
+
+#main .xkar-section-fixed {
+    box-sizing: border-box;
+    block-size: var(--xkar-section-height);
+    overflow: auto;
+    overscroll-behavior: contain;
+}
+#main .xkar-section-fixed:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }

@@ -1,0 +1,78 @@
+.workspace > aside nav .xkar-nav-child {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-inline-start: 25px;
+    padding-inline: 9px 10px;
+}
+.xkar-nav-child::before {
+    position: absolute;
+    inset-inline-start: -10px;
+    top: -4px;
+    bottom: 50%;
+    width: 7px;
+    border-inline-start: 1px solid var(--admin-border, #d8e1ed);
+    border-bottom: 1px solid var(--admin-border, #d8e1ed);
+    border-end-start-radius: 3px;
+    content: "";
+    pointer-events: none;
+}
+.xkar-nav-child svg { flex: none; }
+.xkar-story-menu > summary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    list-style: none;
+}
+.xkar-story-menu > summary::-webkit-details-marker { display: none; }
+.xkar-story-menu > summary::after {
+    content: '';
+    width: 6px;
+    height: 6px;
+    margin-inline-start: auto;
+    border: solid currentColor;
+    border-width: 0 1px 1px 0;
+    transform: rotate(-45deg);
+}
+.xkar-story-menu[open] > summary::after { transform: rotate(45deg); }
+.xkar-story-menu > summary:hover { background: var(--admin-hover, #e5edf7); }
+.xkar-icon-rail .xkar-story-menu > summary { justify-content: center; }
+.xkar-icon-rail .xkar-story-menu > summary > span,
+.xkar-icon-rail .xkar-story-menu > summary::after { display: none; }
+
+.xkar-admin-loader:not([hidden]) {
+    position: fixed;
+    z-index: 100;
+    inset-block-start: 50%;
+    inset-inline-start: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    background: #164a91;
+    color: #fff;
+    box-shadow: 0 4px 16px #15284a40;
+    pointer-events: none;
+}
+.xkar-admin-spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid #ffffff66;
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: xkar-admin-spin .7s linear infinite;
+}
+@keyframes xkar-admin-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+    .xkar-admin-spinner { animation: none; }
+}
+@media (max-width: 680px) {
+    .workspace > aside nav .xkar-nav-child { margin-inline-start: 0; }
+    .xkar-nav-child::before { display: none; }
+}

@@ -1,0 +1,21 @@
+@media (max-width: 1280px) {
+    .workspace[data-xkar-admin-workspace] {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .workspace[data-xkar-admin-workspace] > .panel {
+        min-width: 0;
+        margin: 0;
+        border-radius: 0;
+        border-inline: 0;
+    }
+
+    .workspace[data-xkar-admin-workspace] > .panel > main {
+        padding-inline: 16px;
+    }
+
+    .workspace[data-xkar-admin-workspace] .xkar-dashboard-widgets {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

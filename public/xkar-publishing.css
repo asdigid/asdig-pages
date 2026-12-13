@@ -1,0 +1,6 @@
+.publishing-actions, .publishing-format { display:flex; flex-wrap:wrap; align-items:center; gap:.55rem; margin-block:.6rem; }
+.workspace .publishing-editor { width:100%; max-width:none; }
+.publishing-editor textarea { width:100%; }
+.publishing-editor #body { min-height:20rem; resize:vertical; }
+.publishing-body img { max-width:100%; height:auto; }
+.publishing-body { overflow-wrap:anywhere; }

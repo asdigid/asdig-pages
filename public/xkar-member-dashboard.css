@@ -1,0 +1,16 @@
+.xkar-member-dashboard {
+    color: var(--navy, CanvasText);
+    background: var(--theme-bg, var(--white, Canvas));
+}
+.xkar-member-dashboard .grid > article {
+    color: inherit;
+    background: var(--theme-card, var(--white, Canvas));
+    border-color: var(--border, GrayText);
+}
+.xkar-member-dashboard h2 {
+    font-size: clamp(1.125rem, 2vw, 1.5rem);
+    letter-spacing: -.02em;
+}
+.xkar-member-dashboard h2 a {
+    color: var(--indigo, LinkText);
+}

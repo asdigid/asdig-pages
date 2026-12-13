@@ -1,0 +1,18 @@
+#xkar-account-profile-modal {
+    width: min(42rem, calc(100% - 1.5rem));
+    max-height: 90dvh;
+    overflow: auto;
+    padding: 1.25rem;
+    border: 1px solid var(--admin-border, #c9d6e6);
+    border-radius: .75rem;
+    background: var(--admin-surface, white);
+    color: var(--admin-ink, #17263a);
+}
+
+#xkar-account-profile-modal::backdrop { background: rgb(16 32 54 / 60%); }
+.xkar-account-profile-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.xkar-account-profile-heading h2 { margin: 0; }
+#xkar-account-profile-modal .xkar-menu-tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin-block: 1rem; }
+#xkar-account-profile-modal [data-profile-tab][aria-current] { font-weight: 700; color: var(--admin-blue, #245ca6); }
+#xkar-account-profile-modal [data-profile-status]:empty { display: none; }
+#xkar-account-profile-modal .contact-form { max-width: none; width: 100%; }

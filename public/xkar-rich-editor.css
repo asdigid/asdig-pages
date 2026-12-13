@@ -1,0 +1,22 @@
+[data-rich-editor][hidden], [data-rich-source-hidden] { display: none !important; }
+[data-rich-editor] { min-width: 0; }
+.xkar-rich-toolbar {
+    display: flex; flex-wrap: wrap; gap: .2rem; padding: .4rem;
+    background: var(--admin-tint, #eef4fc); border: 1px solid var(--admin-border, #d8e1ed);
+    border-radius: .55rem .55rem 0 0;
+}
+.xkar-rich-toolbar button {
+    display: inline-grid; place-items: center; width: 44px; height: 44px;
+    padding: 0; color: var(--pages-accent, var(--admin-blue, #245ca6));
+}
+[data-rich-content] {
+    min-height: 19rem; padding: 1rem; overflow-wrap: anywhere;
+    background: var(--admin-surface, Canvas); color: var(--admin-ink, CanvasText);
+    border: 1px solid var(--admin-border, #d8e1ed); border-top: 0; border-radius: 0 0 .55rem .55rem;
+}
+[data-rich-content] img { max-width: 100%; height: auto; }
+[data-rich-content]:focus-visible, .xkar-rich-toolbar button:focus-visible {
+    outline: 2px solid var(--pages-accent, #245ca6);
+    outline-offset: 2px;
+}
+.xkar-entry-publication { color: var(--muted, inherit); }
